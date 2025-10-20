@@ -1,8 +1,9 @@
+
 # Python
 venv/
-.env
 __pycache__/
 *.pyc
+.env
 
 # Node
 node_modules/
@@ -12,6 +13,5 @@ dist/
 # macOS
 .DS_Store
 
-# Misc
+# Logs
 *.log
-
